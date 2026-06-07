@@ -1,0 +1,73 @@
+body {
+  background: linear-gradient(135deg, #0b1326, #131b2e);
+  color: #dae2fd;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.glass-card {
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 1rem;
+  padding: 32px;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+}
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+.quote-card {
+  backdrop-filter: blur(30px);
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 1rem;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+.quote-icon {
+  font-size: 28px;
+  color: #8083ff;
+}
+.quote-text {
+  font-size: 20px;
+  margin: 12px 0;
+}
+.quote-author {
+  font-size: 14px;
+  color: #ddb7ff;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+form input {
+  padding: 10px;
+  border-radius: 0.5rem;
+  border: none;
+}
+form button {
+  padding: 12px;
+  border-radius: 9999px;
+  border: none;
+  background: linear-gradient(90deg, #8083ff, #6f00be);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+.actions button {
+  padding: 12px 24px;
+  border-radius: 9999px;
+  border: none;
+  background: #3cddc7;
+  color: #003731;
+  font-weight: 600;
+  cursor: pointer;
+}
